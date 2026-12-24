@@ -1066,7 +1066,7 @@ mod tests {
             }
         "#;
         let parsed = parse_source(src);
-        assert!(parsed.modules[0].functions[0].borsh_params.is_empty());
+        assert_eq!(parsed.modules[0].functions[0].borsh_params, Vec::<String>::new());
     }
 
     #[test]
