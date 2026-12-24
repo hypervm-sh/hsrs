@@ -1,7 +1,7 @@
 # hsrs
 
-[![actions status](https://img.shields.io/github/actions/workflow/status/harmont-dev/hsrs/ci.yml?branch=main&logo=github)](https://github.com/harmont-dev/hsrs/actions)
-[![codecov](https://img.shields.io/codecov/c/gh/harmont-dev/hsrs?logo=codecov)](https://codecov.io/gh/harmont-dev/hsrs)
+[![actions status](https://img.shields.io/github/actions/workflow/status/hypervm-sh/hsrs/ci.yml?branch=main&logo=github)](https://github.com/hypervm-sh/hsrs/actions)
+[![codecov](https://img.shields.io/codecov/c/gh/hypervm-sh/hsrs?logo=codecov)](https://codecov.io/gh/hypervm-sh/hsrs)
 [![crates.io](https://img.shields.io/crates/v/hsrs?logo=rust)](https://crates.io/crates/hsrs)
 [![minimum rustc 1.85](https://img.shields.io/badge/rustc-1.85+-blue?logo=rust)](https://blog.rust-lang.org/2025/02/20/Rust-1.85.0.html)
 [![discord](https://img.shields.io/discord/1503184719578136576?logo=discord)](https://discord.gg/TcXYncqFWj)

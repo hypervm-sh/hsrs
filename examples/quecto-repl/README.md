@@ -1,7 +1,7 @@
 # QuectoVM REPL
 
 A Haskell REPL backed by a Rust computation engine, demonstrating
-[hsrs](https://github.com/harmont-dev/hsrs) — type-safe Rust → Haskell FFI.
+[hsrs](https://github.com/hypervm-sh/hsrs) — type-safe Rust → Haskell FFI.
 
 ## What this shows
 
